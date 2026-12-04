@@ -103,6 +103,16 @@ endmodule
 
 
 
+
+
+
+
+
+<img width="1841" height="985" alt="Screenshot 2026-11-27 160515" src="https://github.com/user-attachments/assets/650ef10d-1680-42fd-8984-192f899c2529" />
+
+
+
+
 ## Results
 Successfully designed the 1-bit Full Adder and 4-bit Adder using Verilog HDL.
 Simulated the design using Synopsys VCS and verified the output.
